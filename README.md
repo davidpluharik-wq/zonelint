@@ -1,5 +1,7 @@
 # zonelint
 
+[![CI](https://github.com/davidpluharik-wq/zonelint/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/davidpluharik-wq/zonelint/actions/workflows/ci.yml)
+
 Lint a DNS master zone file before you load it. `zonelint` parses RFC 1035-style zone
 syntax, validates RDATA for the common record types and checks the record relationships
 that break real zones: CNAME exclusivity and loops, missing NS glue at apex and
